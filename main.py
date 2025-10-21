@@ -350,8 +350,7 @@ def main():
                 return
 
             else:
-                print(Fore.RED + "\nWrong choice.")
-                print(Fore.RED + "Try again.")
+                print(Fore.RED + "\nWrong choice.\nTry again.")
                 continue
 
             if status == "Admin":
